@@ -13,6 +13,8 @@ export default function Rodape() {
         {secoes.map((secao) => (
           <a key={secao.id} href={"#" + secao.id}>{secao.nome}</a>
         ))}
+        16        {/* estudo de caso do próprio portfólio (PDF em public/) */}
+17        <a href="https://natsuyear.github.io/portfolio-nathalia-nishimuta/estudo-de-caso-portfolio.pdf" target="_blank" rel="noopener">Estudo de caso deste site ↗</a>
       </nav>
     </footer>
   );
