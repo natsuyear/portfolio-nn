@@ -19,20 +19,27 @@ export const secoes = [
 // Certificados concluídos (do mais recente ao mais antigo)
 export const certificados = [
   {
+    data: "10/12/2026",
+    titulo: "Desenvolvimento Full-Stack",
+    por: "Recode · Transforma Futuros, com projeto final S R Hub",
+    link: "https://github.com/natsuyear/sr-hub-api-recode",
+    emBreve: true,
+  },
+  {
+    data: "26/11/2026",
+    titulo: "UI/UX Design Specialization",
+    por: "CalArts (Coursera)",
+    link: "https://www.coursera.org/account/accomplishments/specialization/1E1YDIV81GA9",
+    imagem: "cousera-uxcalarts.png",
+    alt: "Certificado CalArts UI/UX Design",
+  },
+  {
     data: "03/11/2026",
     titulo: "Claude para Builders",
     por: "Tera · 5h, com testes e desafios práticos",
     link: "https://credentials.somostera.com/bb6c891ed7e27e9386516621d4a99455",
     imagem: "cert-tera-claude.jpg",
     alt: "Certificado Tera Claude para Builders",
-  },
-  {
-    data: "25/09/2026",
-    titulo: "Visual Elements of User Interface Design",
-    por: "CalArts (Coursera)",
-    link: "https://coursera.org/verify/FS0ER9CNNMIY",
-    imagem: "cert-calarts.jpg",
-    alt: "Certificado CalArts Visual Elements of User Interface Design",
   },
   {
     data: "22 e 23/08/2026",
@@ -47,8 +54,6 @@ export const certificados = [
 // Cursos que estou fazendo agora ("quando" é opcional)
 export const formacoes = [
   { quando: "Curso 2 de 8", titulo: "Google UX Design Professional Certificate", por: "Google (Coursera)" },
-  { quando: "Cursos 2 de 4", titulo: "Especialização UI/UX Design", por: "CalArts (Coursera)" },
-  { quando: "Dezembro 2026", titulo: "Recode", por: "Curso FullStack + Mentoria" },
   { quando: "2027", titulo: "FreeCodeCamp", por: "Full-Stack Developer Certification" },
 ];
 
@@ -92,9 +97,20 @@ export const habilidades = [
       { nome: "Photoshop e Illustrator" },
       { nome: "HTML, CSS e JavaScript" },
       { nome: "React" },
-      { nome: "Java e APIs REST" },
-      { nome: "Git e GitHub" },
       { nome: "IA generativa aplicada ao design" },
+    ],
+  },
+  {
+    grupo: "Back-end",
+    classe: "x-note",
+    icone: "codigo",
+    itens: [
+      { nome: "Java e Spring Boot" },
+      { nome: "APIs REST e CRUD" },
+      { nome: "MySQL e SQL" },
+      { nome: "Spring Data JPA" },
+      { nome: "Postman" },
+      { nome: "Git e GitHub" },
     ],
   },
 ];
@@ -134,13 +150,24 @@ export const carrosseis = {
     imagens: criarSlides("cardio-slide-", 12, ".jpg", false),
     indicador: "bolinhas",
   },
+  medlembra: {
+    nome: "Estudo de caso MedLembra",
+    imagens: criarSlides("medlembra-slide-", 10, ".jpg", false),
+    indicador: "barra",
+  },
+  srhub: {
+    nome: "Apresentação S R Hub",
+    imagens: criarSlides("sr-hub-", 17, ".jpg", true),
+    indicador: "barra",
+  },
 };
 
 // Tags de cada projeto
 export const tagsProjetos = {
   regina: ["Pesquisa", "Heurísticas de Nielsen", "Proto-personas", "Jornada", "Identidade visual", "Design system", "HTML/CSS/JS"],
   cardiovita: ["Briefing", "Moodboard", "Componentes de UI", "Acessibilidade", "Protótipo com IA", "Lovable"],
-  srhub: ["Java", "API REST", "SQL", "React", "Protótipos"],
+  medlembra: ["Arquitetura da informação", "Mapa de interação", "Wireframes", "Protótipo clicável"],
+  srhub: ["Java", "Spring Boot", "API REST", "MySQL", "JPA", "React", "Axios", "Git e GitHub", "IA no desenvolvimento"],
 };
 
 // Links (botões) de cada projeto
@@ -155,7 +182,13 @@ export const linksProjetos = {
     { texto: "Ver protótipo", link: "https://heartwise-vital-companion.lovable.app" },
     { texto: "Abrir estudo de caso (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/estudo-de-caso-cardiovita.pdf" },
   ],
-  srhub: [
+  medlembra: [
+    { texto: "Ver protótipo", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/medlembra_prototipo" },
+    { texto: "Abrir estudo de caso (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/estudo-de-caso-medlembra.pdf" },
+ ],
+    srhub: [
     { texto: "Ver código no GitHub", link: "https://github.com/natsuyear/sr-hub-api-recode" },
+    { texto: "Documentação técnica (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/documentacao-sr-hub.pdf" },
+    { texto: "Apresentação (PDF)", link: "https://natsuyear.github.io/portfolio-nathalia-nishimuta/apresentacao-sr-hub.pdf" },
   ],
 };
